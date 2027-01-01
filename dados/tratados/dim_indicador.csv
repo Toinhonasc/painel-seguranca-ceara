@@ -1,0 +1,7 @@
+id_indicador,evento,indicador,grupo
+1,Homicídio doloso,Homicídio doloso,CVLI
+2,Feminicídio,Feminicídio,CVLI
+3,Roubo seguido de morte (latrocínio),Latrocínio,CVLI
+4,Lesão corporal seguida de morte,Lesão seguida de morte,CVLI
+5,Tentativa de homicídio,Tentativa de homicídio,Tentativa
+6,Tentativa de feminicídio,Tentativa de feminicídio,Tentativa

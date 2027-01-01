@@ -1,0 +1,186 @@
+id_municipio,municipio,regiao_imediata,regiao_intermediaria
+2300101,Abaiara,Brejo Santo,Juazeiro do Norte
+2300150,Acarape,Redenção-Acarape,Fortaleza
+2300200,Acaraú,Acaraú,Sobral
+2300309,Acopiara,Iguatu,Iguatu
+2300408,Aiuaba,Juazeiro do Norte,Juazeiro do Norte
+2300507,Alcântaras,Sobral,Sobral
+2300606,Altaneira,Juazeiro do Norte,Juazeiro do Norte
+2300705,Alto Santo,Russas - Limoeiro do Norte,Quixadá
+2300754,Amontada,Itapipoca,Fortaleza
+2300804,Antonina do Norte,Juazeiro do Norte,Juazeiro do Norte
+2300903,Apuiarés,Itapagé,Fortaleza
+2301000,Aquiraz,Fortaleza,Fortaleza
+2301109,Aracati,Aracati,Quixadá
+2301208,Aracoiaba,Redenção-Acarape,Fortaleza
+2301257,Ararendá,Crateús,Crateús
+2301307,Araripe,Juazeiro do Norte,Juazeiro do Norte
+2301406,Aratuba,Redenção-Acarape,Fortaleza
+2301505,Arneiroz,Tauá,Crateús
+2301604,Assaré,Juazeiro do Norte,Juazeiro do Norte
+2301703,Aurora,Juazeiro do Norte,Juazeiro do Norte
+2301802,Baixio,Icó,Iguatu
+2301851,Banabuiú,Quixadá,Quixadá
+2301901,Barbalha,Juazeiro do Norte,Juazeiro do Norte
+2301950,Barreira,Redenção-Acarape,Fortaleza
+2302008,Barro,Brejo Santo,Juazeiro do Norte
+2302057,Barroquinha,Camocim,Sobral
+2302107,Baturité,Redenção-Acarape,Fortaleza
+2302206,Beberibe,Fortaleza,Fortaleza
+2302305,Bela Cruz,Acaraú,Sobral
+2302404,Boa Viagem,Canindé,Fortaleza
+2302503,Brejo Santo,Brejo Santo,Juazeiro do Norte
+2302602,Camocim,Camocim,Sobral
+2302701,Campos Sales,Juazeiro do Norte,Juazeiro do Norte
+2302800,Canindé,Canindé,Fortaleza
+2302909,Capistrano,Redenção-Acarape,Fortaleza
+2303006,Caridade,Canindé,Fortaleza
+2303105,Cariré,Sobral,Sobral
+2303204,Caririaçu,Juazeiro do Norte,Juazeiro do Norte
+2303303,Cariús,Iguatu,Iguatu
+2303402,Carnaubal,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+2303501,Cascavel,Fortaleza,Fortaleza
+2303600,Catarina,Iguatu,Iguatu
+2303659,Catunda,Sobral,Sobral
+2303709,Caucaia,Fortaleza,Fortaleza
+2303808,Cedro,Iguatu,Iguatu
+2303907,Chaval,Camocim,Sobral
+2303931,Choró,Quixadá,Quixadá
+2303956,Chorozinho,Fortaleza,Fortaleza
+2304004,Coreaú,Sobral,Sobral
+2304103,Crateús,Crateús,Crateús
+2304202,Crato,Juazeiro do Norte,Juazeiro do Norte
+2304236,Croatá,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+2304251,Cruz,Acaraú,Sobral
+2304269,Deputado Irapuan Pinheiro,Quixadá,Quixadá
+2304277,Ereré,Russas - Limoeiro do Norte,Quixadá
+2304285,Eusébio,Fortaleza,Fortaleza
+2304301,Farias Brito,Juazeiro do Norte,Juazeiro do Norte
+2304350,Forquilha,Sobral,Sobral
+2304400,Fortaleza,Fortaleza,Fortaleza
+2304459,Fortim,Aracati,Quixadá
+2304509,Frecheirinha,Sobral,Sobral
+2304608,General Sampaio,Itapagé,Fortaleza
+2304657,Graça,Sobral,Sobral
+2304707,Granja,Camocim,Sobral
+2304806,Granjeiro,Juazeiro do Norte,Juazeiro do Norte
+2304905,Groaíras,Sobral,Sobral
+2304954,Guaiúba,Fortaleza,Fortaleza
+2305001,Guaraciaba do Norte,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+2305100,Guaramiranga,Redenção-Acarape,Fortaleza
+2305209,Hidrolândia,Sobral,Sobral
+2305233,Horizonte,Fortaleza,Fortaleza
+2305266,Ibaretama,Quixadá,Quixadá
+2305308,Ibiapina,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+2305332,Ibicuitinga,Quixadá,Quixadá
+2305357,Icapuí,Aracati,Quixadá
+2305407,Icó,Icó,Iguatu
+2305506,Iguatu,Iguatu,Iguatu
+2305605,Independência,Crateús,Crateús
+2305654,Ipaporanga,Crateús,Crateús
+2305704,Ipaumirim,Icó,Iguatu
+2305803,Ipu,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+2305902,Ipueiras,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+2306009,Iracema,Russas - Limoeiro do Norte,Quixadá
+2306108,Irauçuba,Itapagé,Fortaleza
+2306207,Itaiçaba,Aracati,Quixadá
+2306256,Itaitinga,Fortaleza,Fortaleza
+2306306,Itapajé,Itapagé,Fortaleza
+2306405,Itapipoca,Itapipoca,Fortaleza
+2306504,Itapiúna,Redenção-Acarape,Fortaleza
+2306553,Itarema,Acaraú,Sobral
+2306603,Itatira,Canindé,Fortaleza
+2306702,Jaguaretama,Russas - Limoeiro do Norte,Quixadá
+2306801,Jaguaribara,Russas - Limoeiro do Norte,Quixadá
+2306900,Jaguaribe,Russas - Limoeiro do Norte,Quixadá
+2307007,Jaguaruana,Aracati,Quixadá
+2307106,Jardim,Juazeiro do Norte,Juazeiro do Norte
+2307205,Jati,Brejo Santo,Juazeiro do Norte
+2307254,Jijoca de Jericoacoara,Acaraú,Sobral
+2307304,Juazeiro do Norte,Juazeiro do Norte,Juazeiro do Norte
+2307403,Jucás,Iguatu,Iguatu
+2307502,Lavras da Mangabeira,Juazeiro do Norte,Juazeiro do Norte
+2307601,Limoeiro do Norte,Russas - Limoeiro do Norte,Quixadá
+2307635,Madalena,Canindé,Fortaleza
+2307650,Maracanaú,Fortaleza,Fortaleza
+2307700,Maranguape,Fortaleza,Fortaleza
+2307809,Marco,Acaraú,Sobral
+2307908,Martinópole,Sobral,Sobral
+2308005,Massapê,Sobral,Sobral
+2308104,Mauriti,Brejo Santo,Juazeiro do Norte
+2308203,Meruoca,Sobral,Sobral
+2308302,Milagres,Brejo Santo,Juazeiro do Norte
+2308351,Milhã,Quixadá,Quixadá
+2308377,Miraíma,Itapipoca,Fortaleza
+2308401,Missão Velha,Juazeiro do Norte,Juazeiro do Norte
+2308500,Mombaça,Iguatu,Iguatu
+2308609,Monsenhor Tabosa,Crateús,Crateús
+2308708,Morada Nova,Russas - Limoeiro do Norte,Quixadá
+2308807,Moraújo,Sobral,Sobral
+2308906,Morrinhos,Sobral,Sobral
+2309003,Mucambo,Sobral,Sobral
+2309102,Mulungu,Redenção-Acarape,Fortaleza
+2309201,Nova Olinda,Juazeiro do Norte,Juazeiro do Norte
+2309300,Nova Russas,Crateús,Crateús
+2309409,Novo Oriente,Crateús,Crateús
+2309458,Ocara,Redenção-Acarape,Fortaleza
+2309508,Orós,Icó,Iguatu
+2309607,Pacajus,Fortaleza,Fortaleza
+2309706,Pacatuba,Fortaleza,Fortaleza
+2309805,Pacoti,Redenção-Acarape,Fortaleza
+2309904,Pacujá,Sobral,Sobral
+2310001,Palhano,Russas - Limoeiro do Norte,Quixadá
+2310100,Palmácia,Fortaleza,Fortaleza
+2310209,Paracuru,Fortaleza,Fortaleza
+2310258,Paraipaba,Fortaleza,Fortaleza
+2310308,Parambu,Tauá,Crateús
+2310407,Paramoti,Canindé,Fortaleza
+2310506,Pedra Branca,Quixadá,Quixadá
+2310605,Penaforte,Brejo Santo,Juazeiro do Norte
+2310704,Pentecoste,Itapagé,Fortaleza
+2310803,Pereiro,Russas - Limoeiro do Norte,Quixadá
+2310852,Pindoretama,Fortaleza,Fortaleza
+2310902,Piquet Carneiro,Iguatu,Iguatu
+2310951,Pires Ferreira,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+2311009,Poranga,Crateús,Crateús
+2311108,Porteiras,Brejo Santo,Juazeiro do Norte
+2311207,Potengi,Juazeiro do Norte,Juazeiro do Norte
+2311231,Potiretama,Russas - Limoeiro do Norte,Quixadá
+2311264,Quiterianópolis,Crateús,Crateús
+2311306,Quixadá,Quixadá,Quixadá
+2311355,Quixelô,Iguatu,Iguatu
+2311405,Quixeramobim,Quixadá,Quixadá
+2311504,Quixeré,Russas - Limoeiro do Norte,Quixadá
+2311603,Redenção,Redenção-Acarape,Fortaleza
+2311702,Reriutaba,Sobral,Sobral
+2311801,Russas,Russas - Limoeiro do Norte,Quixadá
+2311900,Saboeiro,Iguatu,Iguatu
+2311959,Salitre,Juazeiro do Norte,Juazeiro do Norte
+2312007,Santana do Acaraú,Sobral,Sobral
+2312106,Santana do Cariri,Juazeiro do Norte,Juazeiro do Norte
+2312205,Santa Quitéria,Sobral,Sobral
+2312304,São Benedito,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+2312403,São Gonçalo do Amarante,Fortaleza,Fortaleza
+2312502,São João do Jaguaribe,Russas - Limoeiro do Norte,Quixadá
+2312601,São Luís do Curu,Fortaleza,Fortaleza
+2312700,Senador Pompeu,Quixadá,Quixadá
+2312809,Senador Sá,Sobral,Sobral
+2312908,Sobral,Sobral,Sobral
+2313005,Solonópole,Quixadá,Quixadá
+2313104,Tabuleiro do Norte,Russas - Limoeiro do Norte,Quixadá
+2313203,Tamboril,Crateús,Crateús
+2313252,Tarrafas,Juazeiro do Norte,Juazeiro do Norte
+2313302,Tauá,Tauá,Crateús
+2313351,Tejuçuoca,Itapagé,Fortaleza
+2313401,Tianguá,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+2313500,Trairi,Itapipoca,Fortaleza
+2313559,Tururu,Itapipoca,Fortaleza
+2313609,Ubajara,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+2313708,Umari,Icó,Iguatu
+2313757,Umirim,Itapipoca,Fortaleza
+2313807,Uruburetama,Itapipoca,Fortaleza
+2313906,Uruoca,Sobral,Sobral
+2313955,Varjota,Sobral,Sobral
+2314003,Várzea Alegre,Juazeiro do Norte,Juazeiro do Norte
+2314102,Viçosa do Ceará,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
+0,Não informado,Não informado,Não informado
