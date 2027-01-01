@@ -1,0 +1,39 @@
+// Medidas do painel, na tabela fato_vitimas
+
+Vítimas = SUM ( fato_vitimas[vitimas] )
+
+CVLI = CALCULATE ( [Vítimas], dim_indicador[grupo] = "CVLI" )
+
+// Compara só os meses que já têm dado publicado
+CVLI ano anterior =
+CALCULATE (
+    [CVLI],
+    CALCULATETABLE (
+        SAMEPERIODLASTYEAR ( dim_calendario[data] ),
+        dim_calendario[tem_dado] = 1
+    )
+)
+
+Variação % =
+DIVIDE ( [CVLI] - [CVLI ano anterior], [CVLI ano anterior] )
+
+// fato_populacao não tem relação com o calendário; o ano passa pelo TREATAS
+População =
+CALCULATE (
+    SUM ( fato_populacao[populacao] ),
+    TREATAS ( VALUES ( dim_calendario[ano] ), fato_populacao[ano] )
+)
+
+Taxa por 100 mil = DIVIDE ( [CVLI], [População] ) * 100000
+
+CVLI 12 meses =
+VAR ultimo =
+    CALCULATE ( MAX ( dim_calendario[data] ), dim_calendario[tem_dado] = 1 )
+RETURN
+    IF (
+        NOT ISBLANK ( ultimo ),
+        CALCULATE (
+            [CVLI],
+            DATESINPERIOD ( dim_calendario[data], ultimo, -12, MONTH )
+        )
+    )

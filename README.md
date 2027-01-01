@@ -4,7 +4,19 @@ Projeto de BI com dados públicos: coleta em Python, modelo de dados em SQL e pa
 
 Trabalho como consultor no PReVio, com dados de segurança pública, e esse material não pode ser publicado. Montei este projeto para servir de exemplo do mesmo tipo de trabalho. Ele não é usado no PReVio e não tem nenhum dado, tela ou documento de lá.
 
-**Situação:** dados e modelo prontos. Painel em montagem.
+## Painel
+
+Visão geral, com o ano de 2025 selecionado:
+
+![Cartões com CVLI, variação e taxa, e linha do CVLI acumulado em 12 meses](imagens/visao_geral.png)
+
+Municípios:
+
+![Barras com a taxa por 100 mil e tabela com todos os municípios](imagens/municipios.png)
+
+Mulheres e tentativas:
+
+![Feminicídio e tentativa de feminicídio por ano, vítimas por tipo de crime e mulheres vítimas de CVLI](imagens/mulheres_e_tentativas.png)
 
 ## Perguntas que o painel responde
 
@@ -34,7 +46,7 @@ De janeiro a novembro de 2026 foram 46,3% menos vítimas que no mesmo período d
 
 ## Modelo
 
-Modelo estrela, com duas tabelas fato e três dimensões. O SQL está em `sql/modelo.sql`.
+Modelo estrela, com duas tabelas fato e três dimensões. O SQL está em `sql/modelo.sql` e as medidas em DAX estão em `powerbi/medidas.dax`. O Power BI lê os CSVs direto deste repositório.
 
 | Tabela | O que tem | Liga com |
 |---|---|---|
@@ -61,7 +73,7 @@ Os CSVs prontos já estão em `dados/tratados`.
 - O IBGE não publicou estimativa municipal para 2023. Usei a média entre 2022 e 2024.
 - A população de 2022 vem do Censo e a de 2024 em diante vem de estimativas, que são métodos diferentes. Por isso, diferenças pequenas de taxa entre 2022 e os outros anos pedem cautela.
 - Mortes por intervenção policial não entram no CVLI. A fonte só publica esse dado para o estado todo.
-- Em município pequeno, uma ou duas mortes mudam muito a taxa. Nos rankings, uso só municípios com mais de 50 mil habitantes.
+- Em município pequeno, uma ou duas mortes mudam muito a taxa. No gráfico de taxas, uso só municípios com mais de 50 mil habitantes.
 - Os dados mais recentes podem ser revisados pela fonte.
 
 ## Autor
