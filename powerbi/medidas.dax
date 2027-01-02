@@ -37,3 +37,77 @@ RETURN
             DATESINPERIOD ( dim_calendario[data], ultimo, -12, MONTH )
         )
     )
+
+Média por dia =
+DIVIDE (
+    [CVLI],
+    CALCULATE ( COUNTROWS ( dim_calendario ), dim_calendario[tem_dado] = 1 )
+)
+
+// Acumulado desde janeiro; fica vazio depois do último mês publicado
+CVLI no ano =
+IF (
+    MAX ( dim_calendario[data] )
+        <= CALCULATE (
+            MAX ( dim_calendario[data] ),
+            ALL ( dim_calendario ),
+            dim_calendario[tem_dado] = 1
+        ),
+    CALCULATE ( [CVLI], DATESYTD ( dim_calendario[data] ) )
+)
+
+Participação % =
+DIVIDE ( [CVLI], CALCULATE ( [CVLI], ALL ( dim_municipio ) ) )
+
+Mulheres =
+CALCULATE ( SUM ( fato_vitimas[feminino] ), dim_indicador[grupo] = "CVLI" )
+
+Mulheres % = DIVIDE ( [Mulheres], [CVLI] )
+
+// Vermelho quando sobe, verde quando cai
+Cor da variação =
+SWITCH (
+    TRUE (),
+    ISBLANK ( [Variação %] ), "#5B6470",
+    [Variação %] > 0, "#B3382C",
+    "#1F7A5C"
+)
+
+// Frase do topo da Visão geral
+Resumo =
+VAR ano = MAX ( dim_calendario[ano] )
+VAR v = [Variação %]
+VAR t =
+    FILTER (
+        ADDCOLUMNS (
+            VALUES ( dim_municipio[municipio] ),
+            "@p", [População],
+            "@t", [Taxa por 100 mil]
+        ),
+        [@p] > 50000 && [@t] > 0
+    )
+VAR topo = TOPN ( 1, t, [@t], DESC )
+VAR comparacao =
+    SWITCH (
+        TRUE (),
+        ISBLANK ( v ), "",
+        ABS ( v ) < 0.0005, ", o mesmo número do mesmo período de " & ano - 1,
+        ", " & FORMAT ( ABS ( v ), "0.0%", "pt-BR" )
+            & IF ( v > 0, " a mais", " a menos" )
+            & " que no mesmo período de " & ano - 1
+    )
+VAR maior =
+    IF (
+        NOT ISEMPTY ( topo ),
+        " A maior taxa entre os municípios com mais de 50 mil habitantes foi a de "
+            & MAXX ( topo, [municipio] )
+            & ", com "
+            & FORMAT ( MAXX ( topo, [@t] ), "0.0", "pt-BR" )
+            & " por 100 mil."
+    )
+RETURN
+    "Em " & ano & " foram " & FORMAT ( [CVLI], "#,0", "pt-BR" )
+        & " mortes violentas" & comparacao & "." & maior
+
+// Coluna calculada em dim_calendario, usada no eixo dos gráficos por mês
+mes_inicio = DATE ( dim_calendario[ano], dim_calendario[mes], 1 )
