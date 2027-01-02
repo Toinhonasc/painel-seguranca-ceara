@@ -21,6 +21,7 @@ URL_MUNICIPIOS = (
 )
 URL_IBGE = "https://servicodados.ibge.gov.br/api/v3/agregados"
 LOCAIS = f"localidades=N6[N3[{UF_CEARA}]]"
+URL_MALHA = "https://servicodados.ibge.gov.br/api/v4/malhas/municipios/{id}/metadados"
 # 4709 = Censo 2022; 6579 = estimativas anuais
 URL_CENSO = f"{URL_IBGE}/4709/periodos/2022/variaveis/93?{LOCAIS}"
 URL_ESTIMATIVAS = f"{URL_IBGE}/6579/periodos/2024|2025|2026/variaveis/9324?{LOCAIS}"
@@ -37,6 +38,20 @@ def baixar(url, destino):
     print("baixado:", destino.name, f"({len(resposta.content) / 1e6:.1f} MB)")
 
 
+def baixar_centroides(destino):
+    """Um ponto por município, para o mapa de bolhas do painel."""
+    if destino.exists():
+        print("já existe:", destino.name)
+        return
+    pontos = {}
+    for m in json.loads((BRUTOS / "municipios.json").read_text()):
+        resposta = requests.get(URL_MALHA.format(id=m["id"]), timeout=60)
+        resposta.raise_for_status()
+        pontos[m["id"]] = resposta.json()[0]["centroide"]
+    destino.write_text(json.dumps(pontos))
+    print("baixado:", destino.name, f"({len(pontos)} municípios)")
+
+
 if __name__ == "__main__":
     BRUTOS.mkdir(parents=True, exist_ok=True)
     for ano in ANOS:
@@ -44,6 +59,8 @@ if __name__ == "__main__":
     baixar(URL_MUNICIPIOS, BRUTOS / "municipios.json")
     baixar(URL_CENSO, BRUTOS / "populacao_censo.json")
     baixar(URL_ESTIMATIVAS, BRUTOS / "populacao_estimativas.json")
+
+    baixar_centroides(BRUTOS / "centroides.json")
 
     qtd = len(json.loads((BRUTOS / "municipios.json").read_text()))
     print("municípios do Ceará:", qtd)

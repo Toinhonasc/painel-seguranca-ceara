@@ -1,186 +1,186 @@
-id_municipio,municipio,regiao_imediata,regiao_intermediaria
-2300101,Abaiara,Brejo Santo,Juazeiro do Norte
-2300150,Acarape,Redenção-Acarape,Fortaleza
-2300200,Acaraú,Acaraú,Sobral
-2300309,Acopiara,Iguatu,Iguatu
-2300408,Aiuaba,Juazeiro do Norte,Juazeiro do Norte
-2300507,Alcântaras,Sobral,Sobral
-2300606,Altaneira,Juazeiro do Norte,Juazeiro do Norte
-2300705,Alto Santo,Russas - Limoeiro do Norte,Quixadá
-2300754,Amontada,Itapipoca,Fortaleza
-2300804,Antonina do Norte,Juazeiro do Norte,Juazeiro do Norte
-2300903,Apuiarés,Itapagé,Fortaleza
-2301000,Aquiraz,Fortaleza,Fortaleza
-2301109,Aracati,Aracati,Quixadá
-2301208,Aracoiaba,Redenção-Acarape,Fortaleza
-2301257,Ararendá,Crateús,Crateús
-2301307,Araripe,Juazeiro do Norte,Juazeiro do Norte
-2301406,Aratuba,Redenção-Acarape,Fortaleza
-2301505,Arneiroz,Tauá,Crateús
-2301604,Assaré,Juazeiro do Norte,Juazeiro do Norte
-2301703,Aurora,Juazeiro do Norte,Juazeiro do Norte
-2301802,Baixio,Icó,Iguatu
-2301851,Banabuiú,Quixadá,Quixadá
-2301901,Barbalha,Juazeiro do Norte,Juazeiro do Norte
-2301950,Barreira,Redenção-Acarape,Fortaleza
-2302008,Barro,Brejo Santo,Juazeiro do Norte
-2302057,Barroquinha,Camocim,Sobral
-2302107,Baturité,Redenção-Acarape,Fortaleza
-2302206,Beberibe,Fortaleza,Fortaleza
-2302305,Bela Cruz,Acaraú,Sobral
-2302404,Boa Viagem,Canindé,Fortaleza
-2302503,Brejo Santo,Brejo Santo,Juazeiro do Norte
-2302602,Camocim,Camocim,Sobral
-2302701,Campos Sales,Juazeiro do Norte,Juazeiro do Norte
-2302800,Canindé,Canindé,Fortaleza
-2302909,Capistrano,Redenção-Acarape,Fortaleza
-2303006,Caridade,Canindé,Fortaleza
-2303105,Cariré,Sobral,Sobral
-2303204,Caririaçu,Juazeiro do Norte,Juazeiro do Norte
-2303303,Cariús,Iguatu,Iguatu
-2303402,Carnaubal,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-2303501,Cascavel,Fortaleza,Fortaleza
-2303600,Catarina,Iguatu,Iguatu
-2303659,Catunda,Sobral,Sobral
-2303709,Caucaia,Fortaleza,Fortaleza
-2303808,Cedro,Iguatu,Iguatu
-2303907,Chaval,Camocim,Sobral
-2303931,Choró,Quixadá,Quixadá
-2303956,Chorozinho,Fortaleza,Fortaleza
-2304004,Coreaú,Sobral,Sobral
-2304103,Crateús,Crateús,Crateús
-2304202,Crato,Juazeiro do Norte,Juazeiro do Norte
-2304236,Croatá,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-2304251,Cruz,Acaraú,Sobral
-2304269,Deputado Irapuan Pinheiro,Quixadá,Quixadá
-2304277,Ereré,Russas - Limoeiro do Norte,Quixadá
-2304285,Eusébio,Fortaleza,Fortaleza
-2304301,Farias Brito,Juazeiro do Norte,Juazeiro do Norte
-2304350,Forquilha,Sobral,Sobral
-2304400,Fortaleza,Fortaleza,Fortaleza
-2304459,Fortim,Aracati,Quixadá
-2304509,Frecheirinha,Sobral,Sobral
-2304608,General Sampaio,Itapagé,Fortaleza
-2304657,Graça,Sobral,Sobral
-2304707,Granja,Camocim,Sobral
-2304806,Granjeiro,Juazeiro do Norte,Juazeiro do Norte
-2304905,Groaíras,Sobral,Sobral
-2304954,Guaiúba,Fortaleza,Fortaleza
-2305001,Guaraciaba do Norte,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-2305100,Guaramiranga,Redenção-Acarape,Fortaleza
-2305209,Hidrolândia,Sobral,Sobral
-2305233,Horizonte,Fortaleza,Fortaleza
-2305266,Ibaretama,Quixadá,Quixadá
-2305308,Ibiapina,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-2305332,Ibicuitinga,Quixadá,Quixadá
-2305357,Icapuí,Aracati,Quixadá
-2305407,Icó,Icó,Iguatu
-2305506,Iguatu,Iguatu,Iguatu
-2305605,Independência,Crateús,Crateús
-2305654,Ipaporanga,Crateús,Crateús
-2305704,Ipaumirim,Icó,Iguatu
-2305803,Ipu,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-2305902,Ipueiras,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-2306009,Iracema,Russas - Limoeiro do Norte,Quixadá
-2306108,Irauçuba,Itapagé,Fortaleza
-2306207,Itaiçaba,Aracati,Quixadá
-2306256,Itaitinga,Fortaleza,Fortaleza
-2306306,Itapajé,Itapagé,Fortaleza
-2306405,Itapipoca,Itapipoca,Fortaleza
-2306504,Itapiúna,Redenção-Acarape,Fortaleza
-2306553,Itarema,Acaraú,Sobral
-2306603,Itatira,Canindé,Fortaleza
-2306702,Jaguaretama,Russas - Limoeiro do Norte,Quixadá
-2306801,Jaguaribara,Russas - Limoeiro do Norte,Quixadá
-2306900,Jaguaribe,Russas - Limoeiro do Norte,Quixadá
-2307007,Jaguaruana,Aracati,Quixadá
-2307106,Jardim,Juazeiro do Norte,Juazeiro do Norte
-2307205,Jati,Brejo Santo,Juazeiro do Norte
-2307254,Jijoca de Jericoacoara,Acaraú,Sobral
-2307304,Juazeiro do Norte,Juazeiro do Norte,Juazeiro do Norte
-2307403,Jucás,Iguatu,Iguatu
-2307502,Lavras da Mangabeira,Juazeiro do Norte,Juazeiro do Norte
-2307601,Limoeiro do Norte,Russas - Limoeiro do Norte,Quixadá
-2307635,Madalena,Canindé,Fortaleza
-2307650,Maracanaú,Fortaleza,Fortaleza
-2307700,Maranguape,Fortaleza,Fortaleza
-2307809,Marco,Acaraú,Sobral
-2307908,Martinópole,Sobral,Sobral
-2308005,Massapê,Sobral,Sobral
-2308104,Mauriti,Brejo Santo,Juazeiro do Norte
-2308203,Meruoca,Sobral,Sobral
-2308302,Milagres,Brejo Santo,Juazeiro do Norte
-2308351,Milhã,Quixadá,Quixadá
-2308377,Miraíma,Itapipoca,Fortaleza
-2308401,Missão Velha,Juazeiro do Norte,Juazeiro do Norte
-2308500,Mombaça,Iguatu,Iguatu
-2308609,Monsenhor Tabosa,Crateús,Crateús
-2308708,Morada Nova,Russas - Limoeiro do Norte,Quixadá
-2308807,Moraújo,Sobral,Sobral
-2308906,Morrinhos,Sobral,Sobral
-2309003,Mucambo,Sobral,Sobral
-2309102,Mulungu,Redenção-Acarape,Fortaleza
-2309201,Nova Olinda,Juazeiro do Norte,Juazeiro do Norte
-2309300,Nova Russas,Crateús,Crateús
-2309409,Novo Oriente,Crateús,Crateús
-2309458,Ocara,Redenção-Acarape,Fortaleza
-2309508,Orós,Icó,Iguatu
-2309607,Pacajus,Fortaleza,Fortaleza
-2309706,Pacatuba,Fortaleza,Fortaleza
-2309805,Pacoti,Redenção-Acarape,Fortaleza
-2309904,Pacujá,Sobral,Sobral
-2310001,Palhano,Russas - Limoeiro do Norte,Quixadá
-2310100,Palmácia,Fortaleza,Fortaleza
-2310209,Paracuru,Fortaleza,Fortaleza
-2310258,Paraipaba,Fortaleza,Fortaleza
-2310308,Parambu,Tauá,Crateús
-2310407,Paramoti,Canindé,Fortaleza
-2310506,Pedra Branca,Quixadá,Quixadá
-2310605,Penaforte,Brejo Santo,Juazeiro do Norte
-2310704,Pentecoste,Itapagé,Fortaleza
-2310803,Pereiro,Russas - Limoeiro do Norte,Quixadá
-2310852,Pindoretama,Fortaleza,Fortaleza
-2310902,Piquet Carneiro,Iguatu,Iguatu
-2310951,Pires Ferreira,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-2311009,Poranga,Crateús,Crateús
-2311108,Porteiras,Brejo Santo,Juazeiro do Norte
-2311207,Potengi,Juazeiro do Norte,Juazeiro do Norte
-2311231,Potiretama,Russas - Limoeiro do Norte,Quixadá
-2311264,Quiterianópolis,Crateús,Crateús
-2311306,Quixadá,Quixadá,Quixadá
-2311355,Quixelô,Iguatu,Iguatu
-2311405,Quixeramobim,Quixadá,Quixadá
-2311504,Quixeré,Russas - Limoeiro do Norte,Quixadá
-2311603,Redenção,Redenção-Acarape,Fortaleza
-2311702,Reriutaba,Sobral,Sobral
-2311801,Russas,Russas - Limoeiro do Norte,Quixadá
-2311900,Saboeiro,Iguatu,Iguatu
-2311959,Salitre,Juazeiro do Norte,Juazeiro do Norte
-2312007,Santana do Acaraú,Sobral,Sobral
-2312106,Santana do Cariri,Juazeiro do Norte,Juazeiro do Norte
-2312205,Santa Quitéria,Sobral,Sobral
-2312304,São Benedito,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-2312403,São Gonçalo do Amarante,Fortaleza,Fortaleza
-2312502,São João do Jaguaribe,Russas - Limoeiro do Norte,Quixadá
-2312601,São Luís do Curu,Fortaleza,Fortaleza
-2312700,Senador Pompeu,Quixadá,Quixadá
-2312809,Senador Sá,Sobral,Sobral
-2312908,Sobral,Sobral,Sobral
-2313005,Solonópole,Quixadá,Quixadá
-2313104,Tabuleiro do Norte,Russas - Limoeiro do Norte,Quixadá
-2313203,Tamboril,Crateús,Crateús
-2313252,Tarrafas,Juazeiro do Norte,Juazeiro do Norte
-2313302,Tauá,Tauá,Crateús
-2313351,Tejuçuoca,Itapagé,Fortaleza
-2313401,Tianguá,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-2313500,Trairi,Itapipoca,Fortaleza
-2313559,Tururu,Itapipoca,Fortaleza
-2313609,Ubajara,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-2313708,Umari,Icó,Iguatu
-2313757,Umirim,Itapipoca,Fortaleza
-2313807,Uruburetama,Itapipoca,Fortaleza
-2313906,Uruoca,Sobral,Sobral
-2313955,Varjota,Sobral,Sobral
-2314003,Várzea Alegre,Juazeiro do Norte,Juazeiro do Norte
-2314102,Viçosa do Ceará,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral
-0,Não informado,Não informado,Não informado
+id_municipio,municipio,regiao_imediata,regiao_intermediaria,latitude,longitude
+2300101,Abaiara,Brejo Santo,Juazeiro do Norte,-7.3606,-39.0368
+2300150,Acarape,Redenção-Acarape,Fortaleza,-4.2171,-38.6628
+2300200,Acaraú,Acaraú,Sobral,-2.9679,-40.0881
+2300309,Acopiara,Iguatu,Iguatu,-6.122,-39.4938
+2300408,Aiuaba,Juazeiro do Norte,Juazeiro do Norte,-6.6051,-40.2986
+2300507,Alcântaras,Sobral,Sobral,-3.5923,-40.543
+2300606,Altaneira,Juazeiro do Norte,Juazeiro do Norte,-6.9856,-39.6993
+2300705,Alto Santo,Russas - Limoeiro do Norte,Quixadá,-5.5162,-38.2409
+2300754,Amontada,Itapipoca,Fortaleza,-3.2396,-39.7852
+2300804,Antonina do Norte,Juazeiro do Norte,Juazeiro do Norte,-6.7565,-39.9813
+2300903,Apuiarés,Itapagé,Fortaleza,-3.9683,-39.3307
+2301000,Aquiraz,Fortaleza,Fortaleza,-3.9766,-38.3941
+2301109,Aracati,Aracati,Quixadá,-4.681,-37.6855
+2301208,Aracoiaba,Redenção-Acarape,Fortaleza,-4.483,-38.7135
+2301257,Ararendá,Crateús,Crateús,-4.773,-40.7462
+2301307,Araripe,Juazeiro do Norte,Juazeiro do Norte,-7.2393,-40.0765
+2301406,Aratuba,Redenção-Acarape,Fortaleza,-4.4173,-39.025
+2301505,Arneiroz,Tauá,Crateús,-6.2394,-40.1549
+2301604,Assaré,Juazeiro do Norte,Juazeiro do Norte,-6.9096,-39.8692
+2301703,Aurora,Juazeiro do Norte,Juazeiro do Norte,-6.9889,-38.9691
+2301802,Baixio,Icó,Iguatu,-6.7114,-38.753
+2301851,Banabuiú,Quixadá,Quixadá,-5.2622,-38.9036
+2301901,Barbalha,Juazeiro do Norte,Juazeiro do Norte,-7.4037,-39.3446
+2301950,Barreira,Redenção-Acarape,Fortaleza,-4.3219,-38.6202
+2302008,Barro,Brejo Santo,Juazeiro do Norte,-7.1255,-38.7939
+2302057,Barroquinha,Camocim,Sobral,-2.9706,-41.1736
+2302107,Baturité,Redenção-Acarape,Fortaleza,-4.3834,-38.851
+2302206,Beberibe,Fortaleza,Fortaleza,-4.4017,-38.1129
+2302305,Bela Cruz,Acaraú,Sobral,-3.0535,-40.308
+2302404,Boa Viagem,Canindé,Fortaleza,-5.0878,-39.8079
+2302503,Brejo Santo,Brejo Santo,Juazeiro do Norte,-7.5557,-38.9213
+2302602,Camocim,Camocim,Sobral,-2.9498,-40.8009
+2302701,Campos Sales,Juazeiro do Norte,Juazeiro do Norte,-6.9367,-40.2713
+2302800,Canindé,Canindé,Fortaleza,-4.4021,-39.4304
+2302909,Capistrano,Redenção-Acarape,Fortaleza,-4.4678,-38.9079
+2303006,Caridade,Canindé,Fortaleza,-4.2038,-39.1099
+2303105,Cariré,Sobral,Sobral,-3.9519,-40.5217
+2303204,Caririaçu,Juazeiro do Norte,Juazeiro do Norte,-7.0218,-39.2749
+2303303,Cariús,Iguatu,Iguatu,-6.642,-39.4641
+2303402,Carnaubal,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-4.1301,-41.0102
+2303501,Cascavel,Fortaleza,Fortaleza,-4.2391,-38.2971
+2303600,Catarina,Iguatu,Iguatu,-6.2528,-39.9097
+2303659,Catunda,Sobral,Sobral,-4.6296,-40.175
+2303709,Caucaia,Fortaleza,Fortaleza,-3.7836,-38.8097
+2303808,Cedro,Iguatu,Iguatu,-6.5697,-39.0932
+2303907,Chaval,Camocim,Sobral,-3.0926,-41.2326
+2303931,Choró,Quixadá,Quixadá,-4.7723,-39.1911
+2303956,Chorozinho,Fortaleza,Fortaleza,-4.3023,-38.4683
+2304004,Coreaú,Sobral,Sobral,-3.6415,-40.7264
+2304103,Crateús,Crateús,Crateús,-5.1993,-40.7196
+2304202,Crato,Juazeiro do Norte,Juazeiro do Norte,-7.2356,-39.4899
+2304236,Croatá,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-4.3877,-40.9751
+2304251,Cruz,Acaraú,Sobral,-2.8965,-40.3233
+2304269,Deputado Irapuan Pinheiro,Quixadá,Quixadá,-5.887,-39.2662
+2304277,Ereré,Russas - Limoeiro do Norte,Quixadá,-5.9864,-38.3087
+2304285,Eusébio,Fortaleza,Fortaleza,-3.876,-38.4576
+2304301,Farias Brito,Juazeiro do Norte,Juazeiro do Norte,-6.9095,-39.5491
+2304350,Forquilha,Sobral,Sobral,-3.8224,-40.2255
+2304400,Fortaleza,Fortaleza,Fortaleza,-3.7858,-38.528
+2304459,Fortim,Aracati,Quixadá,-4.4644,-37.8737
+2304509,Frecheirinha,Sobral,Sobral,-3.7108,-40.8228
+2304608,General Sampaio,Itapagé,Fortaleza,-4.0639,-39.4511
+2304657,Graça,Sobral,Sobral,-4.0457,-40.774
+2304707,Granja,Camocim,Sobral,-3.2306,-41.0017
+2304806,Granjeiro,Juazeiro do Norte,Juazeiro do Norte,-6.9117,-39.2522
+2304905,Groaíras,Sobral,Sobral,-3.9124,-40.3653
+2304954,Guaiúba,Fortaleza,Fortaleza,-4.1023,-38.6698
+2305001,Guaraciaba do Norte,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-4.2328,-40.9154
+2305100,Guaramiranga,Redenção-Acarape,Fortaleza,-4.2466,-38.9566
+2305209,Hidrolândia,Sobral,Sobral,-4.4326,-40.4051
+2305233,Horizonte,Fortaleza,Fortaleza,-4.1022,-38.465
+2305266,Ibaretama,Quixadá,Quixadá,-4.78,-38.7248
+2305308,Ibiapina,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-3.9511,-41.0062
+2305332,Ibicuitinga,Quixadá,Quixadá,-4.9746,-38.5569
+2305357,Icapuí,Aracati,Quixadá,-4.7386,-37.4106
+2305407,Icó,Icó,Iguatu,-6.389,-38.7834
+2305506,Iguatu,Iguatu,Iguatu,-6.36,-39.2821
+2305605,Independência,Crateús,Crateús,-5.4745,-40.3425
+2305654,Ipaporanga,Crateús,Crateús,-4.9097,-40.8042
+2305704,Ipaumirim,Icó,Iguatu,-6.8092,-38.743
+2305803,Ipu,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-4.3697,-40.6691
+2305902,Ipueiras,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-4.5728,-40.8769
+2306009,Iracema,Russas - Limoeiro do Norte,Quixadá,-5.7779,-38.3382
+2306108,Irauçuba,Itapagé,Fortaleza,-3.8658,-39.8176
+2306207,Itaiçaba,Aracati,Quixadá,-4.7176,-37.8472
+2306256,Itaitinga,Fortaleza,Fortaleza,-3.998,-38.55
+2306306,Itapajé,Itapagé,Fortaleza,-3.7318,-39.5755
+2306405,Itapipoca,Itapipoca,Fortaleza,-3.3946,-39.5982
+2306504,Itapiúna,Redenção-Acarape,Fortaleza,-4.5955,-38.9521
+2306553,Itarema,Acaraú,Sobral,-3.0498,-39.8891
+2306603,Itatira,Canindé,Fortaleza,-4.6255,-39.5782
+2306702,Jaguaretama,Russas - Limoeiro do Norte,Quixadá,-5.4918,-38.7479
+2306801,Jaguaribara,Russas - Limoeiro do Norte,Quixadá,-5.611,-38.525
+2306900,Jaguaribe,Russas - Limoeiro do Norte,Quixadá,-5.9613,-38.705
+2307007,Jaguaruana,Aracati,Quixadá,-4.8657,-37.7467
+2307106,Jardim,Juazeiro do Norte,Juazeiro do Norte,-7.5903,-39.248
+2307205,Jati,Brejo Santo,Juazeiro do Norte,-7.692,-38.9923
+2307254,Jijoca de Jericoacoara,Acaraú,Sobral,-2.8778,-40.4953
+2307304,Juazeiro do Norte,Juazeiro do Norte,Juazeiro do Norte,-7.1828,-39.2862
+2307403,Jucás,Iguatu,Iguatu,-6.458,-39.6073
+2307502,Lavras da Mangabeira,Juazeiro do Norte,Juazeiro do Norte,-6.778,-38.9946
+2307601,Limoeiro do Norte,Russas - Limoeiro do Norte,Quixadá,-5.1502,-38.0562
+2307635,Madalena,Canindé,Fortaleza,-4.8579,-39.509
+2307650,Maracanaú,Fortaleza,Fortaleza,-3.8745,-38.6271
+2307700,Maranguape,Fortaleza,Fortaleza,-4.0067,-38.8121
+2307809,Marco,Acaraú,Sobral,-3.1896,-40.2618
+2307908,Martinópole,Sobral,Sobral,-3.1696,-40.6488
+2308005,Massapê,Sobral,Sobral,-3.4843,-40.3876
+2308104,Mauriti,Brejo Santo,Juazeiro do Norte,-7.3977,-38.7174
+2308203,Meruoca,Sobral,Sobral,-3.5786,-40.4509
+2308302,Milagres,Brejo Santo,Juazeiro do Norte,-7.2721,-38.9429
+2308351,Milhã,Quixadá,Quixadá,-5.6408,-39.1711
+2308377,Miraíma,Itapipoca,Fortaleza,-3.5606,-39.9086
+2308401,Missão Velha,Juazeiro do Norte,Juazeiro do Norte,-7.3065,-39.1529
+2308500,Mombaça,Iguatu,Iguatu,-5.7891,-39.7482
+2308609,Monsenhor Tabosa,Crateús,Crateús,-4.9147,-40.0446
+2308708,Morada Nova,Russas - Limoeiro do Norte,Quixadá,-5.0254,-38.4353
+2308807,Moraújo,Sobral,Sobral,-3.4611,-40.6795
+2308906,Morrinhos,Sobral,Sobral,-3.2841,-40.0892
+2309003,Mucambo,Sobral,Sobral,-3.8978,-40.7559
+2309102,Mulungu,Redenção-Acarape,Fortaleza,-4.3194,-38.9932
+2309201,Nova Olinda,Juazeiro do Norte,Juazeiro do Norte,-7.0931,-39.6651
+2309300,Nova Russas,Crateús,Crateús,-4.6799,-40.5288
+2309409,Novo Oriente,Crateús,Crateús,-5.5924,-40.7709
+2309458,Ocara,Redenção-Acarape,Fortaleza,-4.5265,-38.5073
+2309508,Orós,Icó,Iguatu,-6.2442,-38.9448
+2309607,Pacajus,Fortaleza,Fortaleza,-4.1838,-38.4983
+2309706,Pacatuba,Fortaleza,Fortaleza,-3.9523,-38.5972
+2309805,Pacoti,Redenção-Acarape,Fortaleza,-4.1989,-38.9021
+2309904,Pacujá,Sobral,Sobral,-4.0059,-40.6856
+2310001,Palhano,Russas - Limoeiro do Norte,Quixadá,-4.7084,-38.0281
+2310100,Palmácia,Fortaleza,Fortaleza,-4.1258,-38.842
+2310209,Paracuru,Fortaleza,Fortaleza,-3.4808,-39.0388
+2310258,Paraipaba,Fortaleza,Fortaleza,-3.4223,-39.1793
+2310308,Parambu,Tauá,Crateús,-6.304,-40.6277
+2310407,Paramoti,Canindé,Fortaleza,-4.1598,-39.3771
+2310506,Pedra Branca,Quixadá,Quixadá,-5.4959,-39.844
+2310605,Penaforte,Brejo Santo,Juazeiro do Norte,-7.7804,-39.054
+2310704,Pentecoste,Itapagé,Fortaleza,-3.8538,-39.146
+2310803,Pereiro,Russas - Limoeiro do Norte,Quixadá,-6.038,-38.4858
+2310852,Pindoretama,Fortaleza,Fortaleza,-4.0546,-38.3053
+2310902,Piquet Carneiro,Iguatu,Iguatu,-5.863,-39.4517
+2310951,Pires Ferreira,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-4.2591,-40.5843
+2311009,Poranga,Crateús,Crateús,-4.7995,-41.0774
+2311108,Porteiras,Brejo Santo,Juazeiro do Norte,-7.542,-39.1068
+2311207,Potengi,Juazeiro do Norte,Juazeiro do Norte,-7.0727,-40.0364
+2311231,Potiretama,Russas - Limoeiro do Norte,Quixadá,-5.7496,-38.1676
+2311264,Quiterianópolis,Crateús,Crateús,-5.8752,-40.7622
+2311306,Quixadá,Quixadá,Quixadá,-4.9545,-38.947
+2311355,Quixelô,Iguatu,Iguatu,-6.1775,-39.1242
+2311405,Quixeramobim,Quixadá,Quixadá,-5.2445,-39.3315
+2311504,Quixeré,Russas - Limoeiro do Norte,Quixadá,-5.0872,-37.8639
+2311603,Redenção,Redenção-Acarape,Fortaleza,-4.2456,-38.7624
+2311702,Reriutaba,Sobral,Sobral,-4.1209,-40.6133
+2311801,Russas,Russas - Limoeiro do Norte,Quixadá,-4.8486,-38.1295
+2311900,Saboeiro,Iguatu,Iguatu,-6.4843,-39.8886
+2311959,Salitre,Juazeiro do Norte,Juazeiro do Norte,-7.2048,-40.3664
+2312007,Santana do Acaraú,Sobral,Sobral,-3.461,-40.1647
+2312106,Santana do Cariri,Juazeiro do Norte,Juazeiro do Norte,-7.2219,-39.7565
+2312205,Santa Quitéria,Sobral,Sobral,-4.3407,-40.0419
+2312304,São Benedito,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-4.0408,-40.9695
+2312403,São Gonçalo do Amarante,Fortaleza,Fortaleza,-3.6005,-39.0605
+2312502,São João do Jaguaribe,Russas - Limoeiro do Norte,Quixadá,-5.326,-38.2733
+2312601,São Luís do Curu,Fortaleza,Fortaleza,-3.6463,-39.2645
+2312700,Senador Pompeu,Quixadá,Quixadá,-5.5869,-39.4335
+2312809,Senador Sá,Sobral,Sobral,-3.2701,-40.461
+2312908,Sobral,Sobral,Sobral,-3.811,-40.2279
+2313005,Solonópole,Quixadá,Quixadá,-5.7765,-39.0024
+2313104,Tabuleiro do Norte,Russas - Limoeiro do Norte,Quixadá,-5.3611,-38.0272
+2313203,Tamboril,Crateús,Crateús,-4.9196,-40.3357
+2313252,Tarrafas,Juazeiro do Norte,Juazeiro do Norte,-6.7302,-39.7378
+2313302,Tauá,Tauá,Crateús,-5.9368,-40.2589
+2313351,Tejuçuoca,Itapagé,Fortaleza,-3.932,-39.5833
+2313401,Tianguá,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-3.7361,-41.055
+2313500,Trairi,Itapipoca,Fortaleza,-3.3374,-39.3536
+2313559,Tururu,Itapipoca,Fortaleza,-3.5491,-39.4049
+2313609,Ubajara,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-3.8666,-41.0045
+2313708,Umari,Icó,Iguatu,-6.6233,-38.7303
+2313757,Umirim,Itapipoca,Fortaleza,-3.687,-39.3847
+2313807,Uruburetama,Itapipoca,Fortaleza,-3.6224,-39.5118
+2313906,Uruoca,Sobral,Sobral,-3.3209,-40.6804
+2313955,Varjota,Sobral,Sobral,-4.1679,-40.4939
+2314003,Várzea Alegre,Juazeiro do Norte,Juazeiro do Norte,-6.7718,-39.2979
+2314102,Viçosa do Ceará,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,Sobral,-3.5462,-41.1361
+0,Não informado,Não informado,Não informado,,

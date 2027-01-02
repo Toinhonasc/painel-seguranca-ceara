@@ -2,11 +2,12 @@
 -- Entrada: bruto_sinesp, bruto_municipio, bruto_populacao
 
 CREATE TABLE dim_municipio AS
-SELECT id_municipio, municipio, regiao_imediata, regiao_intermediaria
+SELECT id_municipio, municipio, regiao_imediata, regiao_intermediaria,
+       latitude, longitude   -- centro do município, para o mapa
 FROM bruto_municipio
 UNION ALL
 -- registros que a fonte publica sem município
-SELECT 0, 'Não informado', 'Não informado', 'Não informado';
+SELECT 0, 'Não informado', 'Não informado', 'Não informado', NULL, NULL;
 
 CREATE TABLE dim_indicador (
     id_indicador INTEGER PRIMARY KEY,

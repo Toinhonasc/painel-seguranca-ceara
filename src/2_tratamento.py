@@ -49,6 +49,7 @@ def ler_sinesp():
 
 
 def ler_municipios():
+    centroides = json.loads((BRUTOS / "centroides.json").read_text())
     linhas = []
     for m in json.loads((BRUTOS / "municipios.json").read_text()):
         imediata = m["regiao-imediata"]
@@ -58,6 +59,8 @@ def ler_municipios():
             "chave": sem_acento(m["nome"]),
             "regiao_imediata": imediata["nome"],
             "regiao_intermediaria": imediata["regiao-intermediaria"]["nome"],
+            "latitude": centroides[str(m["id"])]["latitude"],
+            "longitude": centroides[str(m["id"])]["longitude"],
         })
     return pd.DataFrame(linhas)
 
